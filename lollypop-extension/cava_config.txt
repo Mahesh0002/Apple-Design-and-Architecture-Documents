@@ -1,0 +1,19 @@
+; cava config for the Lollypop right-panel visualizer.
+; Ported verbatim from Quickshell's end4-pC/scripts/cava/raw_output_config.txt
+; so the graph matches that look: cava does the FFT, autosens normalisation
+; and noise reduction, and emits raw ASCII values (0..1000) separated by ";".
+[general]
+mode = waves
+framerate = 60
+autosens = 1
+bars = 50
+
+[output]
+method = raw
+raw_target = /dev/stdout
+data_format = ascii
+channels = mono
+mono_option = average
+
+[smoothing]
+noise_reduction = 20
